@@ -395,8 +395,8 @@ github.com/sassoftware/relic/v8 v8.2.0 h1:9/L4S4I6an/JsPNhmcTpqfiOIsLb/iJaePZD1x
 github.com/sassoftware/relic/v8 v8.2.0/go.mod h1:pZy7hLT9WCOKPonV8G/fplvtBLOZd6/kWtKqeHR6nKc=
 github.com/secure-systems-lab/go-securesystemslib v0.11.1 h1:ayahDPjfSIqKegyt5YVGEvQ7SAi72GHXTy+b2YjUd5w=
 github.com/secure-systems-lab/go-securesystemslib v0.11.1/go.mod h1:UyOjhoZLi76ir63u1ptubEevVe6dlNPmNxwgVvKqFFY=
-github.com/securesign-pqc/fulcio v1.10.3-rhtas.2 h1:Fz+WnrPFtb/j4IpLLqNldx135F7pFQB5X9L/xeZQuF8=
-github.com/securesign-pqc/fulcio v1.10.3-rhtas.2/go.mod h1:bNCjcu4JfSeiriGAwxc281Vq4/N9nQkV+schTPvjfm8=
+github.com/securesign-pqc/fulcio v1.10.3-rhtas.3 h1:oZx3RzUmkjB0cbJlfbdgVTnAoak/OiJUIYU5EUDy5ao=
+github.com/securesign-pqc/fulcio v1.10.3-rhtas.3/go.mod h1:9LP5MVEbHSOywQ9cUifbXJAEhBq87zw98dnqqcUxr9k=
 github.com/sergi/go-diff v1.4.0 h1:n/SP9D5ad1fORl+llWyN+D6qoUETXNZARKjyY2/KVCw=
 github.com/sergi/go-diff v1.4.0/go.mod h1:A0bzQcvG0E7Rwjx0REVgAGH58e96+X0MeOfepqsbeW4=
 github.com/shibumi/go-pathspec v1.3.0 h1:QUyMZhFo0Md5B8zV8x2tesohbb5kfbpTi9rBnKh5dkI=
