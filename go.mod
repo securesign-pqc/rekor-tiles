@@ -196,4 +196,4 @@ tool (
 	golang.org/x/tools/cmd/goimports
 )
 
-replace github.com/sigstore/fulcio => github.com/securesign-pqc/fulcio v1.10.3-rhtas.2
+replace github.com/sigstore/fulcio => github.com/securesign-pqc/fulcio v1.10.3-rhtas.3
